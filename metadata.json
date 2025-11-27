@@ -1,0 +1,7 @@
+{
+  "name": "FitPal",
+  "description": "A modern, dark-themed fitness tracker web application featuring activity dashboards, detailed statistics, and an AI-powered fitness mentor.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
