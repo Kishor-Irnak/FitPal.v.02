@@ -1,5 +1,5 @@
 {
-  "homepage": "https://Kishor-Irnak.github.io/FitPal.v.02",
+  "homepage": "https://Kishor-Irnak.github.io/FitPal.v.02/",
   "name": "fitpal",
   "private": true,
   "version": "0.0.0",
@@ -9,7 +9,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@google/genai": "^1.30.0",
